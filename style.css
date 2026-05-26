@@ -1,0 +1,22 @@
+button {
+    color: rgb(252, 250, 254);
+    padding: 10px 20px;
+    border-radius: 10px; 
+    background-color: rgb(12, 72, 92);
+    border: none;
+    font-size: 20px;
+}
+
+div {
+    text-align: center;
+    padding: 10px;
+    background: rgba(112, 108, 108, 0.138);
+    
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #cf03aa 0%, #78cce8);
+    border: 2px solid black;
+    border-radius: 20px;
+}
